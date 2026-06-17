@@ -1,0 +1,101 @@
+:root {
+  --days-one-font-family: "Days One", sans-serif;
+  --chakra-petch-font-family: "Chakra Petch", sans-serif;
+
+  /* Colors */
+  --bg-body-black: #0a0e13;
+  --green-caf: #cafe1c;
+  --shine-gradient: linear-gradient(90deg, #0000, #fff6, #0000);
+}
+
+.bg-body-black-0a0 {
+  background-color: var(--bg-body-black);
+}
+
+.font-days-one {
+  font-family: var(--days-one-font-family);
+}
+
+.font-chakra-petch {
+  font-family: var(--chakra-petch-font-family);
+}
+
+.text-green-caf {
+  color: var(--green-caf);
+}
+
+.bg-green-caf {
+  background-color: var(--green-caf);
+}
+
+.btn-bg-remover {
+  background-color: transparent;
+  border: none;
+}
+
+/* NavBar Start */
+.navbar {
+  font-family: var(--chakra-petch-font-family);
+}
+
+.navbar-brand,
+.navbar-brand:hover,
+.navbar-brand:focus {
+  color: var(--green-caf);
+}
+
+.navbar-brand i {
+  margin-right: 0.7rem;
+}
+
+.navbar-brand span {
+  margin-right: 0.5rem;
+  font-family: var(--chakra-petch-font-family);
+  font-size: 20px;
+}
+
+.navbar-nav .nav-item .nav-link,
+.navbar-nav .nav-item .nav-link {
+  color: white;
+}
+
+.navbar-nav .nav-item .nav-link.active,
+.navbar-nav .nav-item .nav-link:hover {
+  color: var(--green-caf);
+}
+
+.btn-sign {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-sign::before {
+  content: "";
+  background: var(--shine-gradient);
+  width: 100%;
+  height: 100%;
+  transition: left 0.8s;
+  position: absolute;
+  top: 0;
+  left: -100%;
+}
+.btn-sign::after {
+  content: "";
+  background: rgba(0, 0, 0, 0);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.btn-sign:hover::after {
+  background: rgba(0, 0, 0, 0.1);
+}
+.btn-sign:hover::before {
+  left: 100%;
+}
+
+/* NavBar End */
