@@ -69,6 +69,10 @@
   font-size: 12px;
 }
 
+.fs-20-px {
+  font-size: 20px;
+}
+
 .letter-spacing-2 {
   letter-spacing: 2px;
 }
@@ -326,6 +330,20 @@
   right: 5px;
 }
 
+@media (max-width: 700px) {
+  .rocket-title {
+    font-size: 12px;
+  }
+
+  .section-headling {
+    font-size: 21px;
+  }
+}
+
+#our-games {
+  margin-bottom: 100px;
+}
+
 .image-item {
   border-radius: 16px;
   position: relative;
@@ -417,5 +435,67 @@
 .view-all-games-btn:hover {
   color: black;
   background-color: var(--green-caf);
+}
+
+.what-we-do-card {
+  background-color: #1a1a1a;
+  border: 1px solid #1e2938;
+  border-radius: 16px;
+  transition: all 0.5s;
+  overflow: hidden;
+}
+
+.icon-bg {
+  background-color: #1e2938;
+  width: 64px;
+  height: 64px;
+  transition: all 0.5s;
+  color: var(--green-caf);
+}
+
+.what-we-do-card:hover {
+  border: 1px solid var(--green-caf);
+}
+
+.what-we-do-card:hover .icon-bg {
+  background-color: var(--green-caf);
+  color: black;
+}
+
+.top-left-arrow {
+  border-top: 10px solid var(--green-caf);
+  border-bottom: 10px solid transparent;
+  border-left: 10px solid var(--green-caf);
+  border-right: 10px solid transparent;
+  position: absolute;
+  top: -20px;
+  left: -20px;
+  transition: all 0.5s;
+}
+
+.bottom-right-arrow {
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid var(--green-caf);
+  border-left: 10px solid transparent;
+  border-right: 10px solid var(--green-caf);
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  transition: all 0.5s;
+}
+
+.what-we-do-card:hover .top-left-arrow {
+  top: 20px;
+  left: 20px;
+}
+
+.what-we-do-card:hover .bottom-right-arrow {
+  bottom: 20px;
+  right: 20px;
+}
+
+.what-we-do-card,
+.image-what-we-do {
+  min-height: 300px;
 }
 /* About US End */
